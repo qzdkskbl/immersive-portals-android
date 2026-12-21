@@ -1,5 +1,7 @@
 # 沉浸式传送门：安卓增强（Immersive Portals Android）
 
+<p align="center"><img src="icon.png" alt="icon" width="200"></p>
+
 让 [Immersive Portals](https://modrinth.com/mod/immersive-portals) 5.2.0 在安卓（GLES 渲染层，如 MobileGlues）上不再崩溃，并把传送门该有的画面效果完整保留下来，同时兼容 Sodium。
 
 - 游戏版本：Minecraft 1.20.1 / Fabric / Java 17
@@ -7,12 +9,12 @@
 
 ## 下载
 
-**最新版：[Releases → v1.3.1](https://github.com/qzdkskbl/immersive-portals-android/releases/latest)**
+**最新版：[Releases → v1.3.2](https://github.com/qzdkskbl/immersive-portals-android/releases/latest)**
 
 直链（永久有效）：
 
 ```
-https://github.com/qzdkskbl/immersive-portals-android/releases/download/v1.3.1/ImmersivePortalsAndroid-1.3.1.jar
+https://github.com/qzdkskbl/immersive-portals-android/releases/download/v1.3.2/ImmersivePortalsAndroid-1.3.2.jar
 ```
 
 ## 它解决什么
@@ -40,7 +42,7 @@ Immersive Portals 用 `gl_ClipDistance` 做「门框前方裁剪」，这个变�
 ## 安装
 
 1. 把 `MobileGluesFix-*.jar` 从 `mods` 目录删掉（两者改写同一批着色器，留着必冲突）。
-2. 把 `ImmersivePortalsAndroid-1.3.1.jar` 放进 `mods`。
+2. 把 `ImmersivePortalsAndroid-1.3.2.jar` 放进 `mods`。
 3. 必需：Immersive Portals 5.2.0（`immersive-portals-5.2.0-mc1.20.1-fabric.jar`，其内置的 imm_ptl_core、q_misc_util、cloth-config 无需单独安装）、Fabric API、Fabric Loader 0.15 以上、渲染器 MobileGlues 2.0.1 以上。
 4. 建议保留：`sodium-fabric-0.5.13+mc1.20.1.jar`、`modmenu-7.2.2.jar`。
 5. 可选的光影：Iris 1.7.6（5.2.0 只允许恰好 1.7.6；Sodium 同理只允许恰好 0.5.13）。
@@ -56,6 +58,11 @@ Immersive Portals 用 `gl_ClipDistance` 做「门框前方裁剪」，这个变�
 | MiniScaled | 把一个小世界缩小带在身边 | https://modrinth.com/mod/miniscaled |
 
 ## 版本说明
+
+### 1.3.2
+
+- 加上模组图标（`assets/imm_ptl_android/icon.png`，256×256 PNG，`fabric.mod.json` 的 `icon` 字段），Mod Menu、Mod 列表里会显示；
+- 仓库根目录附 `ImmersivePortalsAndroid-1.3.2-source.zip`（完整源码 + 构建脚本 + README/LICENSE，第三方依赖 jar 未打包）。
 
 ### 1.3.1
 
